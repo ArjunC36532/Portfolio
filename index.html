@@ -6,21 +6,14 @@
   <title>Arjun | CS Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="scanlines"></div>
-  <div class="vignette"></div>
-  <div class="floating-particles">
-    <span></span><span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span><span></span>
-  </div>
 
   <nav>
     <div class="container nav-inner">
-      <a href="#" class="nav-logo">A.C.</a>
+      <a href="#" class="nav-logo">Arjun Chaudhary</a>
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
@@ -32,15 +25,9 @@
 
   <header>
     <div class="container">
-      <div class="christmas-lights">
-        <span></span><span></span><span></span><span></span><span></span>
-        <span></span><span></span><span></span><span></span><span></span>
-        <span></span><span></span><span></span><span></span><span></span>
-        <span></span><span></span><span></span><span></span><span></span>
-      </div>
-      <h1 class="hero-title">Arjun Chaudhary</h1>
-      <p class="hero-subtitle">Second Year Computer Science Student<br>Aspiring Software Engineer</p>
-      <a href="Arjun_Chaudhary_SWE_Resume.pdf" class="btn-retro" target="_blank" download="Arjun_Chaudhary_SWE_Resume.pdf">[ View Resume ]</a>
+      <h1>Arjun Chaudhary</h1>
+      <p class="subtitle">Second Year Computer Science Student | Aspiring Software Engineer</p>
+      <a href="Arjun_Chaudhary_SWE_Resume.pdf" class="btn" target="_blank" download="Arjun_Chaudhary_SWE_Resume.pdf">View Resume</a>
     </div>
   </header>
 
@@ -54,107 +41,60 @@
   <section class="experience" id="experience">
     <div class="container">
       <h2>Experience</h2>
-      <div class="experience-timeline">
-        <div class="experience-card">
-          <div class="experience-header">
-            <div class="experience-title">
-              <h3>Backend Software Engineer</h3>
-              <span class="project-name">Automated Medical Resource Allocation System</span>
-              <span class="company">EPICS at ASU</span>
-            </div>
-            <div class="experience-meta">
-              <span class="duration">Aug 2025 – Present</span>
-              <span class="location">Tempe, AZ</span>
-            </div>
+
+      <div class="experience-card">
+        <div class="experience-header">
+          <div>
+            <h3>Backend Software Engineer</h3>
+            <span class="project-name">Automated Medical Resource Allocation System</span>
+            <span class="company">EPICS at ASU</span>
           </div>
-          <div class="experience-content">
-            <div class="achievements">
-              <div class="achievement-item">
-
-                <div class="achievement-text">
-                  <strong>Developed a real-time communication system</strong> enabling doctors to coordinate ECMO patient transfers using Supabase Realtime and fallback polling APIs for message synchronization.
-                </div>
-              </div>
-              <div class="achievement-item">
-
-                <div class="achievement-text">
-                  <strong>Implemented a secure patient registry service</strong> allowing doctors to upload, query, and manage patient data, including geolocation-based mapping of active ECMO cases.
-                </div>
-              </div>
-              <div class="achievement-item">
-
-                <div class="achievement-text">
-                  Currently beta testing with <span class="highlight">Mayo Clinic Hospital, Phoenix and Scottsdale AZ</span>.
-                </div>
-              </div>
-            </div>
+          <div class="experience-meta">
+            <span class="duration">Aug 2025 – Present</span>
+            <span class="location">Tempe, AZ</span>
           </div>
         </div>
+        <ul class="achievements">
+          <li><strong>Developed a real-time communication system</strong> enabling doctors to coordinate ECMO patient transfers using Supabase Realtime and fallback polling APIs for message synchronization.</li>
+          <li><strong>Implemented a secure patient registry service</strong> allowing doctors to upload, query, and manage patient data, including geolocation-based mapping of active ECMO cases.</li>
+          <li>Currently beta testing with <strong>Mayo Clinic Hospital, Phoenix and Scottsdale AZ</strong>.</li>
+        </ul>
+      </div>
 
-        <div class="experience-card">
-          <div class="experience-header">
-            <div class="experience-title">
-              <h3>Software Development Lead</h3>
-              <span class="project-name">Dictated Note Printer Project</span>
-              <span class="company">EPICS at ASU</span>
-            </div>
-            <div class="experience-meta">
-              <span class="duration">Jan 2025 – May 2025</span>
-              <span class="location">Tempe, AZ</span>
-            </div>
+      <div class="experience-card">
+        <div class="experience-header">
+          <div>
+            <h3>Software Development Lead</h3>
+            <span class="project-name">Dictated Note Printer Project</span>
+            <span class="company">EPICS at ASU</span>
           </div>
-          <div class="experience-content">
-            <div class="achievements">
-              <div class="achievement-item">
-
-                <div class="achievement-text">
-                  <strong>Led a 5-person team</strong> to build a full-stack web app (React, Express.js) enabling speech-to-Braille conversion, reducing Braille content preparation time from <span class="highlight">20 minutes to under 2 minutes</span> (90% faster).
-                </div>
-              </div>
-              <div class="achievement-item">
-
-                <div class="achievement-text">
-                  <strong>Engineered an AI pipeline</strong> integrating OpenAI Whisper for speech-to-text and a GPT-based agent for Braille translation, achieving <span class="highlight">95% accuracy</span> and supporting a prototype scale of 100+ users.
-                </div>
-              </div>
-              <div class="achievement-item">
-
-                <div class="achievement-text">
-                  <strong>Collaborated with teachers</strong> to design a hands-free React interface, enhancing accessibility and increasing user engagement by <span class="highlight">80%</span> for visually impaired students in underprivileged schools.
-                </div>
-              </div>
-            </div>
+          <div class="experience-meta">
+            <span class="duration">Jan 2025 – May 2025</span>
+            <span class="location">Tempe, AZ</span>
           </div>
         </div>
+        <ul class="achievements">
+          <li><strong>Led a 5-person team</strong> to build a full-stack web app (React, Express.js) enabling speech-to-Braille conversion, reducing Braille content preparation time from <strong>20 minutes to under 2 minutes</strong> (90% faster).</li>
+          <li><strong>Engineered an AI pipeline</strong> integrating OpenAI Whisper for speech-to-text and a GPT-based agent for Braille translation, achieving <strong>95% accuracy</strong> and supporting a prototype scale of 100+ users.</li>
+          <li><strong>Collaborated with teachers</strong> to design a hands-free React interface, enhancing accessibility and increasing user engagement by <strong>80%</strong> for visually impaired students in underprivileged schools.</li>
+        </ul>
+      </div>
 
-        <div class="experience-card">
-          <div class="experience-header">
-            <div class="experience-title">
-              <h3>Coding Instructor</h3>
-              <span class="company">theCoderSchool</span>
-            </div>
-            <div class="experience-meta">
-              <span class="duration">May 2023 – Dec 2024</span>
-              <span class="location">Folsom, CA</span>
-            </div>
+      <div class="experience-card">
+        <div class="experience-header">
+          <div>
+            <h3>Coding Instructor</h3>
+            <span class="company">theCoderSchool</span>
           </div>
-          <div class="experience-content">
-            <div class="achievements">
-              <div class="achievement-item">
-
-                <div class="achievement-text">
-                  <strong>Delivered 200+ hours</strong> of personalized instruction through weekly one-on-one and two-on-one sessions for 10+ students, teaching core programming concepts, algorithms, and problem-solving strategies.
-                </div>
-              </div>
-              <div class="achievement-item">
-
-                <div class="achievement-text">
-                  <strong>Mentored middle and high school students</strong> in building personal projects—including games, websites, and desktop apps—using Python, Java, and JavaScript; guided students to complete an average of <span class="highlight">1 project per month</span>, boosting independent learning and project confidence.
-                </div>
-              </div>
-            </div>
+          <div class="experience-meta">
+            <span class="duration">May 2023 – Dec 2024</span>
+            <span class="location">Folsom, CA</span>
           </div>
         </div>
+        <ul class="achievements">
+          <li><strong>Delivered 200+ hours</strong> of personalized instruction through weekly one-on-one and two-on-one sessions for 10+ students, teaching core programming concepts, algorithms, and problem-solving strategies.</li>
+          <li><strong>Mentored middle and high school students</strong> in building personal projects—including games, websites, and desktop apps—using Python, Java, and JavaScript; guided students to complete an average of <strong>1 project per month</strong>, boosting independent learning and project confidence.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -167,81 +107,53 @@
           <h3>ECMO Bridge 2.0</h3>
           <p>Facilitating physician-to-physician communication for ECMO machine coordination and patient care across healthcare institutions in partnership with Mayo Clinic.</p>
           <div class="tech-stack">
-            <h4>Tech Stack</h4>
-            <div class="tech-items">
-              <div class="tech-item"><span>React</span></div>
-              <div class="tech-item"><span>Next.js</span></div>
-              <div class="tech-item"><span>FastAPI</span></div>
-            </div>
+            <span>React</span>
+            <span>Next.js</span>
+            <span>FastAPI</span>
           </div>
           <div class="project-links">
-            <a href="https://www.ecmobridge.com/" class="project-link-item" target="_blank">
-              <span>Live Website</span>
-            </a>
+            <a href="https://www.ecmobridge.com/" target="_blank">Live Website &rarr;</a>
           </div>
         </div>
         <div class="project-card">
           <h3>AI Attendance Tracker</h3>
           <p>An AI powered student attendance tracker. Allows teachers to track attendance of students entering a classroom via webcam.</p>
           <div class="tech-stack">
-            <h4>Tech Stack</h4>
-            <div class="tech-items">
-              <div class="tech-item"><span>React</span></div>
-              <div class="tech-item"><span>FastAPI</span></div>
-              <div class="tech-item"><span>OpenCV</span></div>
-              <div class="tech-item"><span>PyTorch</span></div>
-            </div>
+            <span>React</span>
+            <span>FastAPI</span>
+            <span>OpenCV</span>
+            <span>PyTorch</span>
           </div>
           <div class="project-links">
-            <a href="https://youtu.be/o3oHNKd0WnE" class="project-link-item" target="_blank">
-              <span>Project Demo</span>
-            </a>
-            <a href="https://github.com/ArjunC36532/AttendanceTracker" class="project-link-item" target="_blank">
-              <span>Source Code</span>
-            </a>
+            <a href="https://youtu.be/o3oHNKd0WnE" target="_blank">Demo &rarr;</a>
+            <a href="https://github.com/ArjunC36532/AttendanceTracker" target="_blank">Source Code &rarr;</a>
           </div>
         </div>
         <div class="project-card">
           <h3>Sleep Sense</h3>
           <p>An easy way for users to track their sleep and health metrics. Uses a machine learning model to warn users of potential sleep disorders.</p>
           <div class="tech-stack">
-            <h4>Tech Stack</h4>
-            <div class="tech-items">
-              <div class="tech-item"><span>React</span></div>
-              <div class="tech-item"><span>FastAPI</span></div>
-              <div class="tech-item"><span>Scikit-learn</span></div>
-            </div>
+            <span>React</span>
+            <span>FastAPI</span>
+            <span>Scikit-learn</span>
           </div>
           <div class="project-links">
-            <a href="https://youtu.be/OKxoa90-674" class="project-link-item" target="_blank">
-              <span>Project Demo</span>
-            </a>
-            <a href="https://github.com/ArjunC36532/SleepSense" class="project-link-item" target="_blank">
-              <span>Source Code</span>
-            </a>
+            <a href="https://youtu.be/OKxoa90-674" target="_blank">Demo &rarr;</a>
+            <a href="https://github.com/ArjunC36532/SleepSense" target="_blank">Source Code &rarr;</a>
           </div>
         </div>
         <div class="project-card">
           <h3>Braille Translator</h3>
           <p>Minimalist interface allowing users to translate voice into braille output within seconds.</p>
           <div class="tech-stack">
-            <h4>Tech Stack</h4>
-            <div class="tech-items">
-              <div class="tech-item"><span>React</span></div>
-              <div class="tech-item"><span>Express.js</span></div>
-              <div class="tech-item"><span>OpenAI</span></div>
-            </div>
+            <span>React</span>
+            <span>Express.js</span>
+            <span>OpenAI</span>
           </div>
           <div class="project-links">
-            <a href="https://youtu.be/yJddlM3YdjA" class="project-link-item" target="_blank">
-              <span>Project Demo</span>
-            </a>
-            <a href="https://github.com/ArjunC36532/BrailleTranslator" class="project-link-item" target="_blank">
-              <span>Frontend Code</span>
-            </a>
-            <a href="https://github.com/ArjunC36532/braille-backend-code" class="project-link-item" target="_blank">
-              <span>Backend Code</span>
-            </a>
+            <a href="https://youtu.be/yJddlM3YdjA" target="_blank">Demo &rarr;</a>
+            <a href="https://github.com/ArjunC36532/BrailleTranslator" target="_blank">Frontend &rarr;</a>
+            <a href="https://github.com/ArjunC36532/braille-backend-code" target="_blank">Backend &rarr;</a>
           </div>
         </div>
       </div>
@@ -251,54 +163,54 @@
   <section class="skills" id="skills">
     <div class="container">
       <h2>Skills</h2>
-      <div class="skills-categories">
+      <div class="skills-grid">
         <div class="skill-category">
           <h3>Languages</h3>
-          <ul>
-            <li>Python</li>
-            <li>JavaScript</li>
-            <li>Java</li>
-            <li>C/C++</li>
-            <li>SQL</li>
-            <li>HTML/CSS</li>
-          </ul>
+          <div class="skill-tags">
+            <span>Python</span>
+            <span>JavaScript</span>
+            <span>Java</span>
+            <span>C/C++</span>
+            <span>SQL</span>
+            <span>HTML/CSS</span>
+          </div>
         </div>
         <div class="skill-category">
           <h3>Web Technologies</h3>
-          <ul>
-            <li>React</li>
-            <li>Node.js</li>
-            <li>Express</li>
-            <li>Flask</li>
-            <li>FastAPI</li>
-          </ul>
+          <div class="skill-tags">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>Flask</span>
+            <span>FastAPI</span>
+          </div>
         </div>
         <div class="skill-category">
           <h3>Databases</h3>
-          <ul>
-            <li>PostgreSQL</li>
-            <li>Supabase</li>
-          </ul>
+          <div class="skill-tags">
+            <span>PostgreSQL</span>
+            <span>Supabase</span>
+          </div>
         </div>
         <div class="skill-category">
           <h3>Libraries & Tools</h3>
-          <ul>
-            <li>Pandas</li>
-            <li>NumPy</li>
-            <li>Matplotlib</li>
-            <li>OpenCV</li>
-            <li>PyTorch</li>
-            <li>Scikit-learn</li>
-            <li>Git</li>
-          </ul>
+          <div class="skill-tags">
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Matplotlib</span>
+            <span>OpenCV</span>
+            <span>PyTorch</span>
+            <span>Scikit-learn</span>
+            <span>Git</span>
+          </div>
         </div>
         <div class="skill-category">
           <h3>Environments</h3>
-          <ul>
-            <li>Linux</li>
-            <li>VS Code</li>
-            <li>GitHub</li>
-          </ul>
+          <div class="skill-tags">
+            <span>Linux</span>
+            <span>VS Code</span>
+            <span>GitHub</span>
+          </div>
         </div>
       </div>
     </div>
@@ -306,55 +218,9 @@
 
   <footer>
     <div class="container">
-      <div class="footer-glow"></div>
-      <p class="footer-tagline">// friends don't lie, but code does sometimes</p>
       <p>Reach me at: <a href="mailto:arjunc3652@gmail.com">arjunc3652@gmail.com</a></p>
-      <p>&copy; 2025 Arjun Chaudhary</p>
+      <p class="copyright">&copy; 2025 Arjun Chaudhary</p>
     </div>
   </footer>
-
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('revealed');
-        }
-      });
-    }, { threshold: 0.08 });
-
-    document.querySelectorAll('section, .experience-card, .project-card, .skill-category').forEach(el => {
-      el.classList.add('reveal');
-      observer.observe(el);
-    });
-
-    const title = document.querySelector('.hero-title');
-    function flicker() {
-      const r = Math.random();
-      if (r > 0.95) {
-        title.style.opacity = '0.7';
-        setTimeout(() => {
-          title.style.opacity = '1';
-          setTimeout(() => {
-            title.style.opacity = '0.85';
-            setTimeout(() => { title.style.opacity = '1'; }, 80);
-          }, 60);
-        }, 50);
-      }
-      setTimeout(flicker, Math.random() * 3000 + 2000);
-    }
-    flicker();
-
-    let lastScroll = 0;
-    const nav = document.querySelector('nav');
-    window.addEventListener('scroll', () => {
-      const current = window.scrollY;
-      if (current > 100) {
-        nav.classList.add('nav-scrolled');
-      } else {
-        nav.classList.remove('nav-scrolled');
-      }
-      lastScroll = current;
-    });
-  </script>
 </body>
 </html>
