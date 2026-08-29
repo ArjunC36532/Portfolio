@@ -4,220 +4,129 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Arjun | CS Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-  <nav>
-    <div class="container nav-inner">
-      <a href="#" class="nav-logo">Arjun Chaudhary</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-      </div>
-    </div>
-  </nav>
-
-  <header>
-    <div class="container">
+  <div class="container">
+    <header>
       <h1>Arjun Chaudhary</h1>
-      <p class="subtitle">Second Year Computer Science Student | Aspiring Software Engineer</p>
-      <a href="Arjun_Chaudhary_SWE_Resume.pdf" class="btn" target="_blank" download="Arjun_Chaudhary_SWE_Resume.pdf">View Resume</a>
-    </div>
-  </header>
+      <p class="subtitle">Third Year Computer Science Student | Aspiring Software Engineer</p>
+      <p class="nav">
+        <a href="#about">About</a> |
+        <a href="#experience">Experience</a> |
+        <a href="#projects">Projects</a> |
+        <a href="#skills">Skills</a>
+      </p>
+    </header>
 
-  <section class="about" id="about">
-    <div class="container">
+    <hr>
+
+    <section id="about">
       <h2>About Me</h2>
-      <p>Hi! I'm Arjun Chaudhary, a third-year Computer Science student at Barrett, The Honors College at Arizona State University. I work across the full stack with technologies like React, Angular, TypeScript, Next.js, FastAPI, Python, and AWS, with additional experience in AI/ML and databases. I'm passionate about building software that real people use and that makes a meaningful impact. Feel free to reach out!</p>
-    </div>
-  </section>
+      <p>Hi! I'm Arjun Chaudhary, a third-year Computer Science student at Barrett, The Honors College at Arizona State University. I'm passionate about full-stack software engineering and agentic AI, with experience building modern web applications and intelligent systems.</p>
+      <p>I've worked across the full stack using technologies such as React, Angular, Next.js, Spring Boot, FastAPI, PostgreSQL, and AWS. I've also created AI assistants using OpenAI's Responses API to analyze data and automate backend workflows. I'm always pushing myself to learn new programming languages and technologies. I'm passionate about building software that real people use and that makes a meaningful impact. Feel free to reach out!</p>
+    </section>
 
-  <section class="experience" id="experience">
-    <div class="container">
+    <hr>
+
+    <section id="experience">
       <h2>Experience</h2>
 
-      <div class="experience-card">
-        <div class="experience-header">
-          <div>
-            <h3>Software Developer Intern</h3>
-            <span class="company">AVEVA</span>
-          </div>
-          <div class="experience-meta">
-            <span class="duration">May 2026 – Present</span>
-            <span class="location">Scottsdale, AZ</span>
-          </div>
-        </div>
-        <ul class="achievements">
-          <li>Implemented a scalable bulk data import workflow and corresponding API integration using Angular and TypeScript to support ingestion of years of industrial time-series data, collaborating with backend engineers to validate API functionality and end-to-end feature integration, automating a process that previously required weeks to months of manual effort.</li>
-          <li>Resolved 1,000+ linting issues across an Angular/TypeScript codebase, strengthening type safety, maintainability, and long-term reliability of the application.</li>
-          <li>Built a configurable sub-menu in Angular/TypeScript allowing users to personalize UI preferences with browser-based defaults, reducing misconfiguration errors by ~30% and cutting settings-related support overhead by ~25% across the beta release of AVEVA's industrial data visualization platform.</li>
+      <div class="job">
+        <h3>Software Developer Intern</h3>
+        <p class="meta">AVEVA — Scottsdale, AZ<br>May 2026 – August 2026</p>
+        <ul>
+          <li>Integrated and validated 7 beta APIs for a bulk industrial data import feature using Angular, TypeScript, and Postman, helping replace weeks of manual data entry with an automated import workflow.</li>
+          <li>Reduced redundant network traffic by 50% by developing an in-browser caching service in TypeScript that reuses API responses across page components, eliminating duplicate API requests and improving page responsiveness.</li>
+          <li>Resolved 10+ beta-release Angular/TypeScript defects across permission-based access, component rendering, and UI behavior, improving beta release stability for an industrial data platform.</li>
         </ul>
       </div>
 
-      <div class="experience-card">
-        <div class="experience-header">
-          <div>
-            <h3>Co-Founder & Backend Software Developer</h3>
-            <span class="company">ECMO Bridge (EPICS at ASU)</span>
-          </div>
-          <div class="experience-meta">
-            <span class="duration">Aug 2025 – Present</span>
-            <span class="location">Tempe, AZ</span>
-          </div>
-        </div>
-        <ul class="achievements">
-          <li>Wrote 10+ serverless APIs to support a patient referral platform enabling referring physicians to upload and instantly share critical patient data, reducing care coordination from hours of cold-calling to under 2 minutes via sub-100ms real-time notifications through Supabase Realtime, cutting ECMO transfer decision time by 80% across 1,000+ patient records and 40+ regional machines.</li>
-          <li>Built a secure real-time physician messaging system using Supabase Realtime and custom Next.js serverless APIs, enabling clinicians across 40+ ECMO centers to securely exchange patient information through sub-100ms live notifications, resilient polling fallbacks, and end-to-end encrypted messaging.</li>
-          <li>Co-founded the venture, securing $7,500 in pre-seed funding through ASU Venture Devils and Elite Pitch, advancing the platform to beta testing with Mayo Clinic (Phoenix) through collaboration with Mayo Clinic physicians, Mayo Clinic Alix School of Medicine, and Arizona Department of Health Services leadership.</li>
+      <div class="job">
+        <h3>Co-Founder & Full-Stack Software Developer</h3>
+        <p class="meta">ECMO Bridge (EPICS at ASU) — Tempe, AZ<br>Aug 2025 – May 2026</p>
+        <ul>
+          <li>Programmed 10+ TypeScript/Next.js serverless APIs to store and retrieve patient records, ECMO availability, and provider messaging, powering a physician referral platform that streamlines transfer requests and helps locate available ECMO machines for critically ill patients.</li>
+          <li>Designed a PostgreSQL schema for a Supabase database scalable to 500+ users storing patient records, physician profiles, ECMO availability, and provider messaging while implementing role-based access control (RBAC) to protect sensitive healthcare data.</li>
+          <li>Created user-friendly physician referral workflows using React to track, update, and manage patient transfer requests, eliminating cold-calling to locate available ECMO machines, reducing patient transfer time by 90%.</li>
+          <li>Co-founded the venture, securing $7,500 in pre-seed funding through ASU Venture Devils and Elite Pitch, advancing the product an early-stage startup beta testing in collaboration with Mayo Clinic Hospital in Phoenix, Mayo Clinic Alix School of Medicine, and Arizona Department of Health Services leadership.</li>
         </ul>
       </div>
 
-      <div class="experience-card">
-        <div class="experience-header">
-          <div>
-            <h3>Full Stack Software Developer</h3>
-            <span class="company">EPICS at ASU</span>
-          </div>
-          <div class="experience-meta">
-            <span class="duration">Jan 2025 – May 2025</span>
-            <span class="location">Tempe, AZ</span>
-          </div>
-        </div>
-        <ul class="achievements">
-          <li>Led a team of 5 engineers to build a full-stack web app (React, Express.js) for speech-to-Braille conversion, reducing Braille preparation time from 20 minutes to under 2 minutes (90% faster) while developing a hands-free, blind-friendly React interface to improve accessibility and user engagement.</li>
+      <div class="job">
+        <h3>Coding Instructor</h3>
+        <p class="meta">theCoderSchool — Folsom, CA<br>May 2023 – July 2025</p>
+        <ul>
+          <li>Delivered 200+ hours of personalized instruction in Python, Java, and JavaScript through 1:1 and 2:1 sessions, teaching algorithms, problem-solving, and OOP to 10+ students (ages 9–17).</li>
         </ul>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="projects" id="projects">
-    <div class="container">
+    <hr>
+
+    <section id="projects">
       <h2>Projects</h2>
-      <div class="project-list">
-        <div class="project-card">
-          <h3>ECMO Bridge 2.0</h3>
-          <p>Facilitating physician-to-physician communication for ECMO machine coordination and patient care across healthcare institutions in partnership with Mayo Clinic.</p>
-          <div class="tech-stack">
-            <span>React</span>
-            <span>Next.js</span>
-            <span>FastAPI</span>
-          </div>
-          <div class="project-links">
-            <a href="https://www.ecmobridge.com/" target="_blank">Live Website &rarr;</a>
-          </div>
-        </div>
-        <div class="project-card">
-          <h3>AI Attendance Tracker</h3>
-          <p>An AI powered student attendance tracker. Allows teachers to track attendance of students entering a classroom via webcam.</p>
-          <div class="tech-stack">
-            <span>React</span>
-            <span>FastAPI</span>
-            <span>OpenCV</span>
-            <span>PyTorch</span>
-          </div>
-          <div class="project-links">
-            <a href="https://youtu.be/o3oHNKd0WnE" target="_blank">Demo &rarr;</a>
-            <a href="https://github.com/ArjunC36532/AttendanceTracker" target="_blank">Source Code &rarr;</a>
-          </div>
-        </div>
-        <div class="project-card">
-          <h3>Sleep Sense</h3>
-          <p>An easy way for users to track their sleep and health metrics. Uses a machine learning model to warn users of potential sleep disorders.</p>
-          <div class="tech-stack">
-            <span>React</span>
-            <span>FastAPI</span>
-            <span>Scikit-learn</span>
-          </div>
-          <div class="project-links">
-            <a href="https://youtu.be/OKxoa90-674" target="_blank">Demo &rarr;</a>
-            <a href="https://github.com/ArjunC36532/SleepSense" target="_blank">Source Code &rarr;</a>
-          </div>
-        </div>
-        <div class="project-card">
-          <h3>Braille Translator</h3>
-          <p>Minimalist interface allowing users to translate voice into braille output within seconds.</p>
-          <div class="tech-stack">
-            <span>React</span>
-            <span>Express.js</span>
-            <span>OpenAI</span>
-          </div>
-          <div class="project-links">
-            <a href="https://youtu.be/yJddlM3YdjA" target="_blank">Demo &rarr;</a>
-            <a href="https://github.com/ArjunC36532/BrailleTranslator" target="_blank">Frontend &rarr;</a>
-            <a href="https://github.com/ArjunC36532/braille-backend-code" target="_blank">Backend &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <section class="skills" id="skills">
-    <div class="container">
+      <div class="project">
+        <h3>AI Attendance Tracker</h3>
+        <p>An AI powered student attendance tracker. Allows teachers to track attendance of students entering a classroom via webcam.</p>
+        <p><b>Tech:</b> React, FastAPI, OpenCV, PyTorch</p>
+        <p>
+          <a href="https://youtu.be/o3oHNKd0WnE" target="_blank">Demo</a> |
+          <a href="https://github.com/ArjunC36532/AttendanceTracker" target="_blank">Source Code</a>
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>Sleep Sense</h3>
+        <p>An easy way for users to track their sleep and health metrics. Uses a machine learning model to warn users of potential sleep disorders.</p>
+        <p><b>Tech:</b> React, FastAPI, Scikit-learn</p>
+        <p>
+          <a href="https://youtu.be/OKxoa90-674" target="_blank">Demo</a> |
+          <a href="https://github.com/ArjunC36532/SleepSense" target="_blank">Source Code</a>
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>Braille Translator</h3>
+        <p>Minimalist interface allowing users to translate voice into braille output within seconds.</p>
+        <p><b>Tech:</b> React, Express.js, OpenAI</p>
+        <p>
+          <a href="https://youtu.be/yJddlM3YdjA" target="_blank">Demo</a> |
+          <a href="https://github.com/ArjunC36532/BrailleTranslator" target="_blank">Frontend</a> |
+          <a href="https://github.com/ArjunC36532/braille-backend-code" target="_blank">Backend</a>
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>Resume Roaster</h3>
+        <p>Get tailored AI-powered feedback for your software engineering resume. Save and reload your saved resume feedback at any time.</p>
+        <p><b>Tech:</b> React, Next.js, Springboot, OpenAI, AWS EC2, AWS ECR</p>
+        <p>
+          <a href="https://roast-my-resume-gamma-one.vercel.app/" target="_blank">Live Website</a> |
+          <a href="https://github.com/ArjunC36532/RoastMyResume" target="_blank">Source Code</a> |
+        </p>
+      </div>
+    </section>
+
+    <hr>
+
+    <section id="skills">
       <h2>Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-category">
-          <h3>Languages</h3>
-          <div class="skill-tags">
-            <span>Python</span>
-            <span>JavaScript</span>
-            <span>Java</span>
-            <span>C/C++</span>
-            <span>SQL</span>
-            <span>HTML/CSS</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>Web Technologies</h3>
-          <div class="skill-tags">
-            <span>React</span>
-            <span>Node.js</span>
-            <span>Express</span>
-            <span>Flask</span>
-            <span>FastAPI</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>Databases</h3>
-          <div class="skill-tags">
-            <span>PostgreSQL</span>
-            <span>Supabase</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>Libraries & Tools</h3>
-          <div class="skill-tags">
-            <span>Pandas</span>
-            <span>NumPy</span>
-            <span>Matplotlib</span>
-            <span>OpenCV</span>
-            <span>PyTorch</span>
-            <span>Scikit-learn</span>
-            <span>Git</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>Environments</h3>
-          <div class="skill-tags">
-            <span>Linux</span>
-            <span>VS Code</span>
-            <span>GitHub</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <footer>
-    <div class="container">
+      <p><b>Languages:</b> Python, JavaScript, Typescript, Java, C/C++, SQL</p>
+      <p><b>Frontend:</b> React, Next.js, Angular, Node.js</p>
+      <p><b>Backend:</b> Springboot, Express.js, FastAPI, Flask, AWS EC2, AWS ECR</p>
+      <p><b>Databases:</b> PostgreSQL, Supabase</p>
+      <p><b>Tools:</b> Git, Docker, Postman, Linux, GitHub Actions</p>
+    </section>
+
+    <hr>
+
+    <footer>
       <p>Reach me at: <a href="mailto:arjunc3652@gmail.com">arjunc3652@gmail.com</a></p>
-      <p class="copyright">&copy; 2025 Arjun Chaudhary</p>
-    </div>
-  </footer>
+      <p>&copy; 2025 Arjun Chaudhary</p>
+    </footer>
+  </div>
 </body>
 </html>
