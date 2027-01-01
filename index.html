@@ -2,131 +2,182 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Arjun | CS Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arjun Chaudhary | CS Portfolio</title>
+  <meta name="description" content="Portfolio of Arjun Chaudhary, a third-year Computer Science student at Barrett, The Honors College at Arizona State University, focused on full-stack engineering and agentic AI." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>Arjun Chaudhary</h1>
-      <p class="subtitle">Third Year Computer Science Student | Aspiring Software Engineer</p>
-      <p class="nav">
-        <a href="#about">About</a> |
-        <a href="#experience">Experience</a> |
-        <a href="#projects">Projects</a> |
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container">
+      <h1 class="site-title">Arjun Chaudhary</h1>
+      <p class="site-tagline">Third Year Computer Science Student | Aspiring Software Engineer</p>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
-      </p>
-    </header>
+        <a href="#contact">Contact</a>
+        <a href="Arjun_Chaudhary_SWE_Resume.pdf" target="_blank" rel="noopener" aria-label="View Arjun's résumé (PDF, opens in new tab)">Résumé (PDF)</a>
+      </nav>
+    </div>
+  </header>
 
-    <hr>
-
-    <section id="about">
-      <h2>About Me</h2>
+  <main id="main" class="container">
+    <section class="section" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
       <p>Hi! I'm Arjun Chaudhary, a third-year Computer Science student at Barrett, The Honors College at Arizona State University. I'm passionate about full-stack software engineering and agentic AI, with experience building modern web applications and intelligent systems.</p>
       <p>I've worked across the full stack using technologies such as React, Angular, Next.js, Spring Boot, FastAPI, PostgreSQL, and AWS. I've also created AI assistants using OpenAI's Responses API to analyze data and automate backend workflows. I'm always pushing myself to learn new programming languages and technologies. I'm passionate about building software that real people use and that makes a meaningful impact. Feel free to reach out!</p>
     </section>
 
-    <hr>
+    <hr />
 
-    <section id="experience">
-      <h2>Experience</h2>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
 
-      <div class="job">
+      <article class="job">
         <h3>Software Developer Intern</h3>
-        <p class="meta">AVEVA — Scottsdale, AZ<br>May 2026 – August 2026</p>
+        <p class="meta"><strong>AVEVA</strong> — Scottsdale, AZ<br />May 2026 – August 2026</p>
         <ul>
           <li>Integrated and validated 7 beta APIs for a bulk industrial data import feature using Angular, TypeScript, and Postman, helping replace weeks of manual data entry with an automated import workflow.</li>
           <li>Reduced redundant network traffic by 50% by developing an in-browser caching service in TypeScript that reuses API responses across page components, eliminating duplicate API requests and improving page responsiveness.</li>
           <li>Resolved 10+ beta-release Angular/TypeScript defects across permission-based access, component rendering, and UI behavior, improving beta release stability for an industrial data platform.</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="job">
-        <h3>Co-Founder & Full-Stack Software Developer</h3>
-        <p class="meta">ECMO Bridge (EPICS at ASU) — Tempe, AZ<br>Aug 2025 – May 2026</p>
+      <article class="job">
+        <h3>Co-Founder &amp; Full-Stack Software Developer</h3>
+        <p class="meta"><strong>ECMO Bridge (EPICS at ASU)</strong> — Tempe, AZ<br />Aug 2025 – May 2026</p>
         <ul>
           <li>Programmed 10+ TypeScript/Next.js serverless APIs to store and retrieve patient records, ECMO availability, and provider messaging, powering a physician referral platform that streamlines transfer requests and helps locate available ECMO machines for critically ill patients.</li>
           <li>Designed a PostgreSQL schema for a Supabase database scalable to 500+ users storing patient records, physician profiles, ECMO availability, and provider messaging while implementing role-based access control (RBAC) to protect sensitive healthcare data.</li>
           <li>Created user-friendly physician referral workflows using React to track, update, and manage patient transfer requests, eliminating cold-calling to locate available ECMO machines, reducing patient transfer time by 90%.</li>
           <li>Co-founded the venture, securing $7,500 in pre-seed funding through ASU Venture Devils and Elite Pitch, advancing the product an early-stage startup beta testing in collaboration with Mayo Clinic Hospital in Phoenix, Mayo Clinic Alix School of Medicine, and Arizona Department of Health Services leadership.</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="job">
+      <article class="job">
         <h3>Coding Instructor</h3>
-        <p class="meta">theCoderSchool — Folsom, CA<br>May 2023 – July 2025</p>
+        <p class="meta"><strong>theCoderSchool</strong> — Folsom, CA<br />May 2023 – July 2025</p>
         <ul>
           <li>Delivered 200+ hours of personalized instruction in Python, Java, and JavaScript through 1:1 and 2:1 sessions, teaching algorithms, problem-solving, and OOP to 10+ students (ages 9–17).</li>
         </ul>
+      </article>
+    </section>
+
+    <hr />
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+
+      <div class="projects-grid">
+        <article class="project">
+          <h3>AI Attendance Tracker</h3>
+          <div class="project-body">
+            <p>An AI powered student attendance tracker. Allows teachers to track attendance of students entering a classroom via webcam.</p>
+            <p class="tech"><strong>Tech:</strong> React, FastAPI, OpenCV, PyTorch</p>
+            <p class="project-links">
+              <a href="https://youtu.be/o3oHNKd0WnE" target="_blank" rel="noopener noreferrer" aria-label="Watch the AI Attendance Tracker demo (opens in new tab)">Demo</a> |
+              <a href="https://github.com/ArjunC36532/AttendanceTracker" target="_blank" rel="noopener noreferrer" aria-label="AI Attendance Tracker source code (opens in new tab)">Source Code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Sleep Sense</h3>
+          <div class="project-body">
+            <p>An easy way for users to track their sleep and health metrics. Uses a machine learning model to warn users of potential sleep disorders.</p>
+            <p class="tech"><strong>Tech:</strong> React, FastAPI, Scikit-learn</p>
+            <p class="project-links">
+              <a href="https://youtu.be/OKxoa90-674" target="_blank" rel="noopener noreferrer" aria-label="Watch the Sleep Sense demo (opens in new tab)">Demo</a> |
+              <a href="https://github.com/ArjunC36532/SleepSense" target="_blank" rel="noopener noreferrer" aria-label="Sleep Sense source code (opens in new tab)">Source Code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Braille Translator</h3>
+          <div class="project-body">
+            <p>Minimalist interface allowing users to translate voice into braille output within seconds.</p>
+            <p class="tech"><strong>Tech:</strong> React, Express.js, OpenAI</p>
+            <p class="project-links">
+              <a href="https://youtu.be/yJddlM3YdjA" target="_blank" rel="noopener noreferrer" aria-label="Watch the Braille Translator demo (opens in new tab)">Demo</a> |
+              <a href="https://github.com/ArjunC36532/BrailleTranslator" target="_blank" rel="noopener noreferrer" aria-label="Braille Translator frontend code (opens in new tab)">Frontend</a> |
+              <a href="https://github.com/ArjunC36532/braille-backend-code" target="_blank" rel="noopener noreferrer" aria-label="Braille Translator backend code (opens in new tab)">Backend</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Resume Roaster</h3>
+          <div class="project-body">
+            <p>Get tailored AI-powered feedback for your software engineering resume. Save and reload your saved resume feedback at any time.</p>
+            <p class="tech"><strong>Tech:</strong> React, Next.js, Spring Boot, OpenAI, AWS EC2, AWS ECR</p>
+            <p class="project-links">
+              <a href="https://roast-my-resume-gamma-one.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Resume Roaster live website (opens in new tab)">Live Website</a> |
+              <a href="https://github.com/ArjunC36532/RoastMyResume" target="_blank" rel="noopener noreferrer" aria-label="Resume Roaster source code (opens in new tab)">Source Code</a>
+            </p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <hr>
+    <hr />
 
-    <section id="projects">
-      <h2>Projects</h2>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
 
-      <div class="project">
-        <h3>AI Attendance Tracker</h3>
-        <p>An AI powered student attendance tracker. Allows teachers to track attendance of students entering a classroom via webcam.</p>
-        <p><b>Tech:</b> React, FastAPI, OpenCV, PyTorch</p>
-        <p>
-          <a href="https://youtu.be/o3oHNKd0WnE" target="_blank">Demo</a> |
-          <a href="https://github.com/ArjunC36532/AttendanceTracker" target="_blank">Source Code</a>
-        </p>
-      </div>
+      <table class="skills-table">
+        <caption class="visually-hidden">Technical skills</caption>
+        <tbody>
+          <tr>
+            <th scope="row">Languages</th>
+            <td>Python, JavaScript, TypeScript, Java, C/C++, SQL</td>
+          </tr>
+          <tr>
+            <th scope="row">Frontend</th>
+            <td>React, Next.js, Angular, Node.js</td>
+          </tr>
+          <tr>
+            <th scope="row">Backend</th>
+            <td>Spring Boot, Express.js, FastAPI, Flask, AWS EC2, AWS ECR</td>
+          </tr>
+          <tr>
+            <th scope="row">Databases</th>
+            <td>PostgreSQL, Supabase</td>
+          </tr>
+          <tr>
+            <th scope="row">Tools</th>
+            <td>Git, Docker, Postman, Linux, GitHub Actions</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
 
-      <div class="project">
-        <h3>Sleep Sense</h3>
-        <p>An easy way for users to track their sleep and health metrics. Uses a machine learning model to warn users of potential sleep disorders.</p>
-        <p><b>Tech:</b> React, FastAPI, Scikit-learn</p>
-        <p>
-          <a href="https://youtu.be/OKxoa90-674" target="_blank">Demo</a> |
-          <a href="https://github.com/ArjunC36532/SleepSense" target="_blank">Source Code</a>
-        </p>
-      </div>
+    <hr />
 
-      <div class="project">
-        <h3>Braille Translator</h3>
-        <p>Minimalist interface allowing users to translate voice into braille output within seconds.</p>
-        <p><b>Tech:</b> React, Express.js, OpenAI</p>
-        <p>
-          <a href="https://youtu.be/yJddlM3YdjA" target="_blank">Demo</a> |
-          <a href="https://github.com/ArjunC36532/BrailleTranslator" target="_blank">Frontend</a> |
-          <a href="https://github.com/ArjunC36532/braille-backend-code" target="_blank">Backend</a>
-        </p>
-      </div>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
 
-      <div class="project">
-        <h3>Resume Roaster</h3>
-        <p>Get tailored AI-powered feedback for your software engineering resume. Save and reload your saved resume feedback at any time.</p>
-        <p><b>Tech:</b> React, Next.js, Springboot, OpenAI, AWS EC2, AWS ECR</p>
-        <p>
-          <a href="https://roast-my-resume-gamma-one.vercel.app/" target="_blank">Live Website</a> |
-          <a href="https://github.com/ArjunC36532/RoastMyResume" target="_blank">Source Code</a> |
+      <div class="contact-box">
+        <p>I'm always happy to connect about software, AI, or a project worth building. Feel free to reach out!</p>
+        <p class="contact-links">
+          <strong>Email:</strong> <a href="mailto:arjunc3652@gmail.com">arjunc3652@gmail.com</a><br />
+          <strong>GitHub:</strong> <a href="https://github.com/ArjunC36532" target="_blank" rel="noopener" aria-label="Arjun's GitHub profile (opens in new tab)">github.com/ArjunC36532</a><br />
+          <strong>Résumé:</strong> <a href="Arjun_Chaudhary_SWE_Resume.pdf" target="_blank" rel="noopener" aria-label="View Arjun's résumé (PDF, opens in new tab)">Arjun_Chaudhary_SWE_Resume.pdf</a>
         </p>
       </div>
     </section>
+  </main>
 
-    <hr>
-
-    <section id="skills">
-      <h2>Skills</h2>
-
-      <p><b>Languages:</b> Python, JavaScript, Typescript, Java, C/C++, SQL</p>
-      <p><b>Frontend:</b> React, Next.js, Angular, Node.js</p>
-      <p><b>Backend:</b> Springboot, Express.js, FastAPI, Flask, AWS EC2, AWS ECR</p>
-      <p><b>Databases:</b> PostgreSQL, Supabase</p>
-      <p><b>Tools:</b> Git, Docker, Postman, Linux, GitHub Actions</p>
-    </section>
-
-    <hr>
-
-    <footer>
-      <p>Reach me at: <a href="mailto:arjunc3652@gmail.com">arjunc3652@gmail.com</a></p>
-      <p>&copy; 2025 Arjun Chaudhary</p>
-    </footer>
-  </div>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2027 Arjun Chaudhary</p>
+    </div>
+  </footer>
 </body>
 </html>

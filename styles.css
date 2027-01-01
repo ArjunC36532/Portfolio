@@ -1,107 +1,329 @@
-/* Early 2000s simple layout */
+/* Arjun Chaudhary | Portfolio
+   Early-2000s personal site: white page, serif body text, Arial headings,
+   plain gray panels, and classic blue underlined links. */
 
 * {
-  margin: 0;
-  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  font-family: "Times New Roman", Times, serif;
-  background-color: #ffffff;
+  margin: 0;
+  background: #ffffff;
   color: #000000;
-  line-height: 1.5;
-  padding: 20px;
+  font: 14px/1.55 "Times New Roman", Times, serif;
 }
 
 .container {
-  max-width: 720px;
+  width: 760px;
+  max-width: calc(100% - 28px);
   margin: 0 auto;
-}
-
-header {
-  text-align: center;
-  padding-bottom: 10px;
-}
-
-header h1 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 24px;
-  font-weight: bold;
-  margin-bottom: 6px;
-}
-
-.subtitle {
-  font-size: 14px;
-  margin-bottom: 10px;
-}
-
-.nav {
-  font-size: 14px;
-}
-
-hr {
-  border: none;
-  border-top: 1px solid #000000;
-  margin: 16px 0;
-}
-
-section {
-  margin-bottom: 8px;
-}
-
-h2 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 18px;
-  font-weight: bold;
-  margin-bottom: 10px;
-}
-
-h3 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  font-weight: bold;
-  margin-bottom: 4px;
-}
-
-p {
-  font-size: 14px;
-  margin-bottom: 10px;
 }
 
 a {
   color: #0000ee;
+  text-decoration: underline;
 }
 
 a:visited {
   color: #551a8b;
 }
 
-.job,
-.project {
-  margin-bottom: 18px;
+a:focus-visible {
+  outline: 1px dotted #000000;
+  outline-offset: 2px;
 }
 
-.meta {
-  font-size: 13px;
-  margin-bottom: 8px;
+hr {
+  margin: 0;
+  border: 0;
+  border-top: 1px solid #999999;
 }
 
-ul {
-  margin-left: 22px;
-  margin-bottom: 10px;
+.skip-link {
+  position: absolute;
+  top: -9999px;
+  left: 0;
+  padding: 6px 10px;
+  border: 1px solid #000000;
+  background: #ffffff;
+  color: #0000ee;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
 }
 
-li {
-  font-size: 14px;
-  margin-bottom: 6px;
+.skip-link:focus {
+  top: 8px;
+  left: 8px;
+  z-index: 10;
 }
 
-footer {
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+  padding-top: 24px;
   text-align: center;
-  padding-top: 4px;
 }
 
-footer p {
-  font-size: 13px;
-  margin-bottom: 4px;
+.site-title {
+  margin: 0;
+  color: #000000;
+  font: bold 30px/1.2 Arial, Helvetica, sans-serif;
+}
+
+.site-title a {
+  color: #000000;
+  text-decoration: none;
+}
+
+.site-title a:hover {
+  color: #000000;
+  text-decoration: underline;
+}
+
+.site-tagline {
+  margin: 5px 0 0;
+  color: #333333;
+  font: 12px/1.5 Arial, Helvetica, sans-serif;
+}
+
+.site-nav {
+  margin-top: 16px;
+  padding: 7px 8px;
+  border: 1px solid #999999;
+  background: #f3f3f3;
+  font: 12px/1.6 Arial, Helvetica, sans-serif;
+}
+
+.site-nav a {
+  white-space: nowrap;
+}
+
+.site-nav a + a::before {
+  display: inline-block;
+  margin: 0 7px;
+  color: #666666;
+  content: "|";
+  text-decoration: none;
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  padding: 24px 0;
+}
+
+.section h2 {
+  margin: 0 0 12px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #999999;
+  color: #000000;
+  font: bold 18px/1.3 Arial, Helvetica, sans-serif;
+}
+
+.section > p {
+  margin: 0 0 10px;
+}
+
+.section > p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Experience ---------- */
+
+.job {
+  margin-bottom: 22px;
+}
+
+.job:last-child {
+  margin-bottom: 0;
+}
+
+.job h3 {
+  margin: 0 0 2px;
+  color: #000000;
+  font: bold 15px/1.3 Arial, Helvetica, sans-serif;
+}
+
+.job .meta {
+  margin: 0 0 8px;
+  color: #333333;
+  font: 12px/1.55 Arial, Helvetica, sans-serif;
+}
+
+.job .meta strong {
+  color: #000000;
+}
+
+.job ul {
+  margin: 0 0 0 20px;
+  padding: 0;
+  list-style: disc;
+}
+
+.job li {
+  margin-bottom: 5px;
+}
+
+.job li:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Projects ---------- */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.project {
+  border: 1px solid #888888;
+  background: #ffffff;
+}
+
+.project h3 {
+  margin: 0;
+  padding: 6px 10px;
+  border-bottom: 1px solid #888888;
+  background: #ececec;
+  color: #000000;
+  font: bold 14px/1.3 Arial, Helvetica, sans-serif;
+}
+
+.project-body {
+  padding: 10px 12px 12px;
+}
+
+.project-body p {
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.project-body .tech {
+  color: #222222;
+  font: 12px/1.5 Arial, Helvetica, sans-serif;
+}
+
+.project-body .project-links {
+  margin: 10px 0 0;
+  padding-top: 8px;
+  border-top: 1px dotted #888888;
+  color: #333333;
+  font: 12px/1.6 Arial, Helvetica, sans-serif;
+}
+
+/* ---------- Skills ---------- */
+
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 13px/1.5 Arial, Helvetica, sans-serif;
+}
+
+.skills-table th,
+.skills-table td {
+  padding: 7px 9px;
+  border: 1px solid #888888;
+  text-align: left;
+  vertical-align: top;
+}
+
+.skills-table th {
+  width: 130px;
+  background: #ececec;
+  color: #000000;
+  font-weight: bold;
+}
+
+/* ---------- Contact ---------- */
+
+.contact-box {
+  padding: 14px 16px;
+  border: 1px solid #888888;
+  background: #f7f7f7;
+}
+
+.contact-box p {
+  margin: 0 0 10px;
+}
+
+.contact-box p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-links {
+  color: #222222;
+  font: 12px/1.8 Arial, Helvetica, sans-serif;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  padding: 14px 0 28px;
+  border-top: 1px solid #999999;
+  color: #333333;
+  font: 11px/1.5 Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 620px) {
+  .site-header {
+    padding-top: 18px;
+  }
+
+  .site-title {
+    font-size: 24px;
+  }
+
+  .site-tagline {
+    font-size: 11px;
+  }
+
+  .site-nav {
+    line-height: 1.9;
+  }
+
+  .section {
+    padding: 20px 0;
+  }
+
+  .section h2 {
+    font-size: 17px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-table {
+    font-size: 12px;
+  }
+
+  .skills-table th,
+  .skills-table td {
+    padding: 6px 7px;
+  }
+
+  .skills-table th {
+    width: 92px;
+  }
 }

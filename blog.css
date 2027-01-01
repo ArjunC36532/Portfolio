@@ -1,148 +1,60 @@
-/* Early 2000's Minimalistic Design */
+/* Blog page styles, layered on top of the shared early-2000s styles in styles.css. */
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: "Times New Roman", Times, serif;
-  background-color: #ffffff;
-  color: #000000;
-  line-height: 1.6;
-  padding: 20px;
-}
-
-.container {
-  max-width: 700px;
-  margin: 0 auto;
-}
-
-/* Header */
-header {
-  border-bottom: 2px solid #000000;
-  padding: 20px 0;
-  margin-bottom: 30px;
+.blog-main {
+  padding: 24px 0 30px;
 }
 
 .back-link {
-  color: #0000ff;
-  text-decoration: underline;
-  font-size: 14px;
-  margin-bottom: 15px;
-  display: inline-block;
+  margin: 0 0 14px;
+  font: 12px/1.5 Arial, Helvetica, sans-serif;
 }
 
-.back-link:hover {
-  color: #0000cc;
-}
-
-header h1 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 24px;
-  font-weight: bold;
-  margin-bottom: 10px;
-  color: #000000;
-}
-
-header .date {
-  font-size: 12px;
-  color: #666666;
-}
-
-.resume-link {
-  color: #0000ff;
-  text-decoration: underline;
-  font-size: 14px;
-  margin-left: 15px;
-}
-
-.resume-link:hover {
-  color: #0000cc;
-}
-
-/* Navigation */
-nav {
+.blog-header {
   margin-bottom: 20px;
-  padding-bottom: 15px;
-  border-bottom: 1px solid #cccccc;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #999999;
 }
 
-/* Main Content */
-main {
-  margin: 30px 0;
+.blog-header h1 {
+  margin: 0 0 6px;
+  color: #000000;
+  font: bold 24px/1.3 Arial, Helvetica, sans-serif;
 }
 
-article {
-  border: 1px solid #000000;
-  padding: 20px;
-  background-color: #ffffff;
+.article-meta {
+  margin: 0;
+  color: #333333;
+  font: 12px/1.5 Arial, Helvetica, sans-serif;
 }
 
-.intro {
-  font-size: 14px;
+.article-body p {
+  margin: 0 0 12px;
+  line-height: 1.6;
+}
+
+.article-body .intro {
+  font-size: 15px;
   font-style: italic;
-  margin-bottom: 20px;
-  padding-bottom: 15px;
-  border-bottom: 1px solid #cccccc;
-  line-height: 1.6;
 }
 
-h2 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 20px;
-  font-weight: bold;
-  margin: 25px 0 15px 0;
+.article-body h2 {
+  margin: 22px 0 8px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid #bbbbbb;
   color: #000000;
-  border-bottom: 1px solid #000000;
-  padding-bottom: 5px;
+  font: bold 17px/1.3 Arial, Helvetica, sans-serif;
 }
 
-h2::after {
-  display: none;
+.article-body p:last-child {
+  margin-bottom: 0;
 }
 
-p {
-  margin-bottom: 15px;
-  font-size: 14px;
-  line-height: 1.6;
-  color: #000000;
-  text-align: justify;
-}
-
-/* Footer */
-footer {
-  border-top: 2px solid #000000;
-  padding: 20px 0;
-  margin-top: 40px;
-  text-align: center;
-}
-
-footer p {
-  font-size: 12px;
-  color: #000000;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  body {
-    padding: 10px;
+@media (max-width: 620px) {
+  .blog-main {
+    padding: 20px 0 24px;
   }
-  
-  .container {
-    padding: 0 10px;
-  }
-  
-  header h1 {
-    font-size: 20px;
-  }
-  
-  h2 {
-    font-size: 18px;
-  }
-  
-  article {
-    padding: 15px;
+
+  .blog-header h1 {
+    font-size: 21px;
   }
 }
